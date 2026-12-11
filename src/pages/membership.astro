@@ -10,10 +10,11 @@ const alumniClasses = Object.keys(
   members.alumni,
 ) as (keyof typeof members.alumni)[];
 
+// Founders first, then classes in Greek-alphabet order.
 const pledgeClassOrder = [
-  "Founders", "Alpha", "Beta", "Gamma", "Delta", "Epsilon", "Zeta", "Eta",
-  "Theta", "Iota", "Kappa", "Lambda", "Mu", "Nu", "Xi", "Omicron", "Pi",
-  "Rho", "Sigma", "Tau", "Upsilon", "Phi", "Chi", "Psi", "Omega"
+  "Founders", "Alpha", "Beta", "Gamma", "Delta", "Epsilon", "Zeta", "Eta", "Theta", "Iota",
+  "Kappa", "Lambda", "Mu", "Nu", "Xi", "Omicron", "Pi", "Rho", "Sigma", "Tau", "Upsilon",
+  "Phi", "Chi", "Psi", "Omega",
 ];
 
 const brothersByClass: Record<string, typeof members.brothers> = {};
