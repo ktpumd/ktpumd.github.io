@@ -204,6 +204,11 @@
             "pledgeClass": "Pi"
         },
         {
+            "firstName": "Ryan",
+            "lastName": "Fluhr",
+            "pledgeClass": "Sigma"
+        },
+        {
             "firstName": "Loren",
             "lastName": "Foster",
             "pledgeClass": "Mu"
@@ -252,6 +257,11 @@
             "firstName": "Mahitha",
             "lastName": "Jasti",
             "pledgeClass": "Rho"
+        },
+        {
+            "firstName": "Om",
+            "lastName": "Karle",
+            "pledgeClass": "Sigma"
         },
         {
             "firstName": "Emma",
@@ -304,6 +314,16 @@
             "pledgeClass": "Xi"
         },
         {
+            "firstName": "Shreyan",
+            "lastName": "Pasham",
+            "pledgeClass": "Sigma"
+        },
+        {
+            "firstName": "Arya",
+            "lastName": "Patel",
+            "pledgeClass": "Rho"
+        },
+        {
             "firstName": "Dev",
             "lastName": "Patel",
             "pledgeClass": "Xi"
@@ -317,11 +337,6 @@
             "firstName": "Poojan",
             "lastName": "Patel",
             "pledgeClass": "Kappa"
-        },
-        {
-            "firstName": "Arya",
-            "lastName": "Patel",
-            "pledgeClass": "Rho"
         },
         {
             "firstName": "Vidhu",
@@ -359,9 +374,19 @@
             "pledgeClass": "Rho"
         },
         {
+            "firstName": "Arnav",
+            "lastName": "Subudhi",
+            "pledgeClass": "Sigma"
+        },
+        {
             "firstName": "Isabelle",
             "lastName": "Summann",
             "pledgeClass": "Kappa"
+        },
+        {
+            "firstName": "Gautam",
+            "lastName": "Tangirala",
+            "pledgeClass": "Sigma"
         },
         {
             "firstName": "Tanvi",
@@ -392,6 +417,11 @@
             "firstName": "Matthew",
             "lastName": "Wlazlo",
             "pledgeClass": "Omicron"
+        },
+        {
+            "firstName": "Griffin",
+            "lastName": "Wong",
+            "pledgeClass": "Sigma"
         },
         {
             "firstName": "Michael",

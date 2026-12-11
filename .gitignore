@@ -22,3 +22,8 @@ pnpm-debug.log*
 
 # jetbrains setting folder
 .idea/
+
+# headshot updater
+.headshots/
+Claude outputs/
+__pycache__/

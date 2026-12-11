@@ -1,0 +1,4 @@
+opencv-python>=4.8
+pillow>=10
+pillow-heif>=0.16
+numpy
