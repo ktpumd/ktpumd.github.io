@@ -1,6 +1,6 @@
 # Headshot updater
 
-Turns "Website Pic" Google Form uploads into consistently cropped `public/img/brothers/First_Last.jpg` files. No Google login needed.
+Turns "Website Pic" Google Form uploads into consistently cropped `src/assets/brothers/First_Last.jpg` files. No Google login needed.
 
 1. In Google Drive, open the form's upload folder (named like `Upload pic of yourself here (File responses)`), then right-click → **Download**. You get a .zip.
 2. With Claude: run `/update-pictures`. By hand:
@@ -8,7 +8,7 @@ Turns "Website Pic" Google Form uploads into consistently cropped `public/img/br
 ```bash
 python3 scripts/headshots/update_headshots.py import ~/Downloads/<the zip>   # unpack new photos, match names
 python3 scripts/headshots/update_headshots.py process                       # crop + .headshots/preview.png
-python3 scripts/headshots/update_headshots.py apply                         # write into public/img/brothers
+python3 scripts/headshots/update_headshots.py apply                         # write into src/assets/brothers
 ```
 
 `import` with no path uses the newest `.zip` in `.headshots/`, then the newest `*File responses*.zip` in `~/Downloads`.

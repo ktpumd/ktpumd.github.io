@@ -7,7 +7,7 @@ Errors (fail the check):
   - a member is missing firstName/lastName, or a brother has an unknown pledge class
   - a headshot isn't square, is larger than 250 KB, or isn't a real JPEG
 Warnings (printed only):
-  - photos in public/img/brothers that no member uses
+  - photos in src/assets/brothers that no member uses
   - the same person listed twice in one section
 
 Fix photo problems with scripts/headshots/update_headshots.py (or /update-pictures in Claude).
@@ -20,7 +20,7 @@ from PIL import Image
 
 REPO = Path(__file__).resolve().parents[1]
 MEMBERS = REPO / "src" / "data" / "members.json"
-PHOTOS = REPO / "public" / "img" / "brothers"
+PHOTOS = REPO / "src" / "assets" / "brothers"
 MAX_KB = 250
 
 GREEK = ["Alpha", "Beta", "Gamma", "Delta", "Epsilon", "Zeta", "Eta", "Theta", "Iota", "Kappa",
@@ -54,7 +54,7 @@ photos = {f.stem: f for f in PHOTOS.glob("*.jpg")}
 
 for p in current:
     if stem(p) not in photos:
-        errors.append(f"{stem(p)} has no photo (expected public/img/brothers/{stem(p)}.jpg)")
+        errors.append(f"{stem(p)} has no photo (expected src/assets/brothers/{stem(p)}.jpg)")
 
 for name, f in sorted(photos.items()):
     kb = f.stat().st_size / 1024

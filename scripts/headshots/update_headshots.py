@@ -4,14 +4,14 @@ KTP UMD headshot updater.
 
 Takes the Google Form's upload folder as downloaded from Drive (a .zip or an
 unzipped folder), matches each photo to members.json, face-detects and crops it
-to the site's house style, and writes public/img/brothers/First_Last.jpg.
+to the site's house style, and writes src/assets/brothers/First_Last.jpg.
 
 Google Forms names uploads "<original name> - <uploader's Google account name>.<ext>",
 so the photo files alone say who they belong to. No Google login needed.
 
     python3 scripts/headshots/update_headshots.py import [ZIP_OR_FOLDER]  # unpack new photos, match names
     python3 scripts/headshots/update_headshots.py process                 # crop into .headshots/out + preview
-    python3 scripts/headshots/update_headshots.py apply                   # copy into public/img/brothers
+    python3 scripts/headshots/update_headshots.py apply                   # copy into src/assets/brothers
 
 import with no path uses the newest *.zip in .headshots/, then the newest
 "*File responses*.zip" in ~/Downloads.
@@ -40,7 +40,7 @@ HERE = Path(__file__).resolve().parent
 WORK = REPO / ".headshots"
 INBOX = WORK / "inbox"          # new photos, named <sha1>.<ext>
 OUT = WORK / "out"              # cropped results, named First_Last.jpg
-BROTHERS = REPO / "public" / "img" / "brothers"
+BROTHERS = REPO / "src" / "assets" / "brothers"
 MEMBERS = REPO / "src" / "data" / "members.json"
 OVERRIDES = HERE / "name_overrides.json"
 PROCESSED = HERE / "processed.json"     # sha1s of photos already applied
@@ -351,7 +351,7 @@ def main():
     i.add_argument("path", nargs="?", help="the downloaded .zip or folder (default: newest download)")
     p = sub.add_parser("process", help="crop into .headshots/out and build preview.png")
     p.add_argument("--local-dir", help="crop files named First_Last.<ext> from this folder instead of the form")
-    a = sub.add_parser("apply", help="copy crops into public/img/brothers")
+    a = sub.add_parser("apply", help="copy crops into src/assets/brothers")
     a.add_argument("--skip", nargs="*", help="First_Last stems to leave out")
     a.add_argument("--local-dir-run", action="store_true", help="don't touch processed.json")
     args = ap.parse_args()

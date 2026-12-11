@@ -1,29 +1,37 @@
 ---
+import { Picture } from "astro:assets";
+import type { ImageMetadata } from "astro";
+import placeholder from "../assets/placeholder.jpg";
+
 interface Props {
   firstName: string;
   lastName: string;
   role?: string;
   pledgeClass?: string;
-  photoPath?: string;
 }
 
-const { firstName, lastName, role, pledgeClass, photoPath } = Astro.props;
-const base = import.meta.env.BASE_URL;
+const { firstName, lastName, role, pledgeClass } = Astro.props;
 
-// Generate photo path if not provided
-const defaultPhotoPath = `${base}img/brothers/${firstName}_${lastName}.jpg`;
-const imageSrc = photoPath || defaultPhotoPath;
-const placeholderPath = `${base}img/placeholder.jpg`;
+// Headshots live in src/assets/brothers/First_Last.jpg. Astro turns each one into
+// small AVIF/WebP files at build time, so only the master JPEG is kept in the repo.
+const photos = import.meta.glob<{ default: ImageMetadata }>("../assets/brothers/*.jpg");
+const load = photos[`../assets/brothers/${firstName}_${lastName}.jpg`];
+const photo = load ? (await load()).default : placeholder;
 ---
 
 <article class="member-card">
   <div class="member-card__image-wrapper">
-    <img
-      src={imageSrc}
+    <Picture
+      src={photo}
+      formats={["avif", "webp"]}
+      widths={[140, 280]}
+      width={280}
+      height={280}
+      sizes="(max-width: 768px) 120px, 140px"
       alt={`${firstName} ${lastName}`}
       class="member-card__image"
       loading="lazy"
-      onerror={`this.src='${placeholderPath}'`}
+      decoding="async"
     />
   </div>
   <div class="member-card__info">
@@ -65,7 +73,12 @@ const placeholderPath = `${base}img/placeholder.jpg`;
     transition: opacity var(--transition-base);
   }
 
+  .member-card__image-wrapper :global(picture) {
+    display: contents;
+  }
+
   .member-card__image {
+    display: block;
     width: 100%;
     height: 100%;
     object-fit: cover;
