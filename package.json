@@ -10,6 +10,6 @@
     "check": "python3 scripts/check.py"
   },
   "dependencies": {
-    "astro": "^5.16.11"
+    "astro": "^7.5.0"
   }
 }
