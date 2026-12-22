@@ -279,6 +279,11 @@
             "pledgeClass": "Rho"
         },
         {
+            "firstName": "Nimi",
+            "lastName": "Kompally",
+            "pledgeClass": "Sigma"
+        },
+        {
             "firstName": "Kieran",
             "lastName": "Kuczma",
             "pledgeClass": "Sigma"
@@ -367,6 +372,11 @@
             "firstName": "Poojan",
             "lastName": "Patel",
             "pledgeClass": "Kappa"
+        },
+        {
+            "firstName": "Rishi",
+            "lastName": "Rajadhyaksha",
+            "pledgeClass": "Sigma"
         },
         {
             "firstName": "Vidhu",
