@@ -124,6 +124,11 @@
             "pledgeClass": "Pi"
         },
         {
+            "firstName": "Aditya",
+            "lastName": "Agarwal",
+            "pledgeClass": "Sigma"
+        },
+        {
             "firstName": "Vihan",
             "lastName": "Amarasinghe",
             "pledgeClass": "Xi"
@@ -244,6 +249,11 @@
             "pledgeClass": "Rho"
         },
         {
+            "firstName": "Kriti",
+            "lastName": "Gurukar",
+            "pledgeClass": "Sigma"
+        },
+        {
             "firstName": "Deena",
             "lastName": "Habash",
             "pledgeClass": "Mu"
@@ -267,6 +277,16 @@
             "firstName": "Emma",
             "lastName": "Kim",
             "pledgeClass": "Rho"
+        },
+        {
+            "firstName": "Kieran",
+            "lastName": "Kuczma",
+            "pledgeClass": "Sigma"
+        },
+        {
+            "firstName": "Rachel",
+            "lastName": "Le",
+            "pledgeClass": "Sigma"
         },
         {
             "firstName": "Jane",
@@ -304,6 +324,11 @@
             "pledgeClass": "Lambda"
         },
         {
+            "firstName": "Srihas",
+            "lastName": "Motati",
+            "pledgeClass": "Sigma"
+        },
+        {
             "firstName": "Vivaan",
             "lastName": "Motwani",
             "pledgeClass": "Rho"
@@ -312,6 +337,11 @@
             "firstName": "Kavya",
             "lastName": "Mukkamala",
             "pledgeClass": "Xi"
+        },
+        {
+            "firstName": "Delancey",
+            "lastName": "Owens",
+            "pledgeClass": "Sigma"
         },
         {
             "firstName": "Shreyan",
@@ -369,6 +399,11 @@
             "pledgeClass": "Rho"
         },
         {
+            "firstName": "Ariyanna",
+            "lastName": "Soheili",
+            "pledgeClass": "Sigma"
+        },
+        {
             "firstName": "Eliakim",
             "lastName": "St. Germain",
             "pledgeClass": "Rho"
@@ -394,6 +429,11 @@
             "pledgeClass": "Omicron"
         },
         {
+            "firstName": "Jeff",
+            "lastName": "Thayil",
+            "pledgeClass": "Sigma"
+        },
+        {
             "firstName": "Izzy",
             "lastName": "Thomas",
             "pledgeClass": "Nu"
@@ -407,6 +447,11 @@
             "firstName": "Anna",
             "lastName": "Tzeng",
             "pledgeClass": "Nu"
+        },
+        {
+            "firstName": "Sidharth",
+            "lastName": "Vallamsetty",
+            "pledgeClass": "Sigma"
         },
         {
             "firstName": "Pratham",
